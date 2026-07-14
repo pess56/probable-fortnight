@@ -1,0 +1,81 @@
+import { Doctor } from '../types';
+
+export const mockDoctors: Doctor[] = [
+  {
+    id: '1',
+    nome: 'Dr. João Pereira',
+    especialidade: 'Clínico Geral',
+    endereco: 'Av. Paulista, 1000 - Bela Vista, São Paulo',
+    latitude: -23.5613,
+    longitude: -46.6565,
+    telefone: '(11) 3000-1001',
+  },
+  {
+    id: '2',
+    nome: 'Dra. Ana Costa',
+    especialidade: 'Cardiologia',
+    endereco: 'Rua Augusta, 500 - Consolação, São Paulo',
+    latitude: -23.5534,
+    longitude: -46.6626,
+    telefone: '(11) 3000-1002',
+  },
+  {
+    id: '3',
+    nome: 'Dr. Carlos Souza',
+    especialidade: 'Ortopedia',
+    endereco: 'Rua Oscar Freire, 300 - Jardins, São Paulo',
+    latitude: -23.5629,
+    longitude: -46.6702,
+    telefone: '(11) 3000-1003',
+  },
+  {
+    id: '4',
+    nome: 'Dra. Beatriz Lima',
+    especialidade: 'Pediatria',
+    endereco: 'Av. Rebouças, 800 - Pinheiros, São Paulo',
+    latitude: -23.5670,
+    longitude: -46.6820,
+    telefone: '(11) 3000-1004',
+  },
+  {
+    id: '5',
+    nome: 'Dr. Rafael Mendes',
+    especialidade: 'Dermatologia',
+    endereco: 'Av. Brigadeiro Faria Lima, 2000 - Itaim Bibi, São Paulo',
+    latitude: -23.5750,
+    longitude: -46.6850,
+    telefone: '(11) 3000-1005',
+  },
+  {
+    id: '6',
+    nome: 'Dra. Fernanda Alves',
+    especialidade: 'Ginecologia',
+    endereco: 'Rua Vergueiro, 1500 - Liberdade, São Paulo',
+    latitude: -23.5720,
+    longitude: -46.6350,
+    telefone: '(11) 3000-1006',
+  },
+  {
+    id: '7',
+    nome: 'Dr. Marcos Ribeiro',
+    especialidade: 'Cardiologia',
+    endereco: 'Av. Ibirapuera, 700 - Moema, São Paulo',
+    latitude: -23.5940,
+    longitude: -46.6650,
+    telefone: '(11) 3000-1007',
+  },
+  {
+    id: '8',
+    nome: 'Dra. Juliana Santos',
+    especialidade: 'Endocrinologia',
+    endereco: 'Rua Cardeal Arcoverde, 400 - Pinheiros, São Paulo',
+    latitude: -23.5580,
+    longitude: -46.6890,
+    telefone: '(11) 3000-1008',
+  },
+];
+
+export const especialidades = [
+  'Todas',
+  ...Array.from(new Set(mockDoctors.map((d) => d.especialidade))),
+];
